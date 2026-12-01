@@ -1,0 +1,7 @@
+{
+  "name": "rickmorty-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
