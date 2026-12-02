@@ -1,13 +1,13 @@
-import type { Routes } from '@angular/router';
+import { Routes } from '@angular/router';
 
 export const routes: Routes = [
+  { path: '', redirectTo: 'characters', pathMatch: 'full' },
   {
-    path: 'home',
-    loadComponent: () => import('./home/home.page').then((m) => m.HomePage),
+    path: 'characters',
+    loadComponent: () => import('./pages/characters/characters.page').then((m) => m.CharactersPage),
   },
   {
-    path: '',
-    redirectTo: 'home',
-    pathMatch: 'full',
+    path: 'character-detail/:id',
+    loadComponent: () => import('./pages/character-detail/character-detail.page').then((m) => m.CharacterDetailPage),
   },
 ];
